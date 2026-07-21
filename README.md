@@ -1,76 +1,107 @@
-# Hi, I'm Anthony Roberts 👋
+# 👋 Hi, I'm Anthony Roberts
 
-## Information Technology Professional
-
-**Technology • Integrity • Continuous Learning**
+## IT Support | Cybersecurity | Networking | Cloud
 
 Welcome to my GitHub!
 
-I'm an Information Technology professional with a Master of Information Systems Management specializing in Information Security, along with Bachelor's and Associate's degrees in Information Technology.
+I'm an Information Technology professional with a Master of Science in Information Security & Assurance and a passion for cybersecurity, networking, cloud technologies, and IT support.
 
-I'm currently transitioning into a full-time IT career after years of technical experience in military avionics, electronics troubleshooting, electrical systems, and customer-focused problem solving.
+I enjoy building practical cybersecurity projects that demonstrate incident response, risk analysis, vulnerability assessments, networking fundamentals, and security best practices.
 
 ---
 
-## Areas of Interest
+# 🎓 Education
 
-- IT Support
-- Cybersecurity
-- Systems Administration
-- Cloud Computing
-- Microsoft 365
-- Windows Administration
+- Master of Science – Information Security & Assurance
+- Bachelor of Science – Information Technology / Multimedia & Visual Communications
+- Associate of Applied Science – Information Technology
+
+---
+
+# 🏆 Professional Certifications
+
+- Google Cybersecurity Professional Certificate
+- Cisco Networking Academy – Networking Basics
+- Fortinet Certified Fundamentals
+- Fortinet Certified Associate
+- Fortinet Certified Professional
+- AWS Certified Cloud Practitioner *(Currently Studying)*
+
+---
+
+# 💻 Technical Skills
+
+## Operating Systems
+
+- Windows 10/11
 - Linux
-- Networking
-- AWS
 
----
+## Networking
 
-## Current Certifications & Training
-
-- Google Cybersecurity Professional Certificate *(In Progress)*
-- AWS Certified Cloud Practitioner *(In Progress)*
-- Cisco Networking Academy *(In Progress)*
-- CompTIA A+ *(In Progress)*
-- CompTIA Security+ *(Planned)*
-
----
-
-## Technical Skills
-
-- Windows 10 / 11
-- Microsoft 365
-- Linux
-- AWS Cloud
-- Oracle VirtualBox
-- SQL
-- Java
-- HTML
 - TCP/IP
 - DNS
 - DHCP
-- Hardware Troubleshooting
-- Software Installation
-- Router Configuration
-- Printer Installation
-- Technical Support
+- Routing & Switching
+- Network Troubleshooting
+
+## Cybersecurity
+
+- Incident Response
+- Vulnerability Assessment
+- Risk Analysis
+- Threat Modeling
+- Security Governance
+- Security Monitoring
+
+## Cloud
+
+- AWS (In Progress)
+- Microsoft Azure Fundamentals
+
+## Tools
+
+- Git
+- GitHub
+- SQL
+- Linux CLI
+- Fortinet
+- Cisco Networking
 
 ---
 
-## Featured Projects
+# 📂 Featured Projects
 
-- 🏥 MediBook Enterprise Information System (Graduate Capstone)
-- 🔒 Google Cybersecurity Labs *(Coming Soon)*
-- ☁️ AWS Cloud Labs *(Coming Soon)*
-- 🖥️ Windows Home Lab *(Coming Soon)*
-- 🐧 Linux Administration Labs *(Coming Soon)*
-- 🌐 Networking Labs *(Coming Soon)*
-- 🗄️ SQL Investigations *(Coming Soon)*
+## 🔐 Cybersecurity
+
+- Security Incident Investigation
+- Enterprise Vulnerability Assessment
+- Bank Risk Register
+- PASTA Threat Model
+
+## 💻 Software Development
+
+- MediBook Capstone Project
 
 ---
 
-## My Goal
+# 🌱 Currently Learning
 
-I'm passionate about solving technical problems, learning new technologies, and building secure, reliable IT systems. This GitHub documents my journey as I continue growing my skills through hands-on projects and professional development.
+- AWS Cloud Practitioner
+- Windows Server
+- Active Directory
+- PowerShell
+- Advanced Networking
+- Cloud Security
+
+---
+
+# 📫 Connect With Me
+
+- **LinkedIn:** www.linkedin.com/in/anthony-roberts-b78a1272
+- **GitHub:** github.com/AJRobertsIT
+
+---
+
+> *"Continuous learning, practical experience, and professional growth."*
 
 Thank you for visiting my profile!
