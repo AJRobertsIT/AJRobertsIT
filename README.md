@@ -1,16 +1,16 @@
 # 👋 Hi, I'm Anthony Roberts
 
-## IT Support | Cybersecurity | Networking | Cloud
+## IT Support | Cybersecurity | Networking | Cloud Technologies
 
-Welcome to my GitHub!
+Welcome to my GitHub portfolio!
 
-I'm an Information Technology professional with a Master of Science in Information Security & Assurance and a passion for cybersecurity, networking, cloud technologies, and IT support.
+I'm an Information Technology professional with graduate-level education in Information Security & Assurance and a background in technical leadership. I'm passionate about cybersecurity, networking, cloud technologies, and solving technical problems.
 
-I enjoy building practical cybersecurity projects that demonstrate incident response, risk analysis, vulnerability assessments, networking fundamentals, and security best practices.
+This GitHub showcases projects that demonstrate practical experience in incident response, vulnerability assessments, threat modeling, risk management, networking, and software development.
 
 ---
 
-# 🎓 Education
+## 🎓 Education
 
 - Master of Science – Information Security & Assurance
 - Bachelor of Science – Information Technology / Multimedia & Visual Communications
@@ -18,90 +18,88 @@ I enjoy building practical cybersecurity projects that demonstrate incident resp
 
 ---
 
-# 🏆 Professional Certifications
+## 🏆 Certifications
 
 - Google Cybersecurity Professional Certificate
 - Cisco Networking Academy – Networking Basics
-- Fortinet Certified Fundamentals
-- Fortinet Certified Associate
-- Fortinet Certified Professional
-- AWS Certified Cloud Practitioner *(Currently Studying)*
+- Fortinet Certified Fundamentals in Cybersecurity
+- Fortinet NSE 1 Certified in Cybersecurity
+- Fortinet NSE 2 Certified in Cybersecurity
+
+### Currently Studying
+
+- AWS Certified Cloud Practitioner
 
 ---
 
-# 💻 Technical Skills
+## 💻 Technical Skills
 
-## Operating Systems
-
-- Windows 10/11
+**Operating Systems**
+- Windows
 - Linux
 
-## Networking
-
+**Networking**
 - TCP/IP
 - DNS
 - DHCP
 - Routing & Switching
 - Network Troubleshooting
 
-## Cybersecurity
-
+**Cybersecurity**
 - Incident Response
 - Vulnerability Assessment
-- Risk Analysis
+- Risk Assessment
 - Threat Modeling
 - Security Governance
 - Security Monitoring
 
-## Cloud
+**Cloud**
+- Microsoft Azure
+- Amazon Web Services (AWS)
 
-- AWS (In Progress)
-- Microsoft Azure Fundamentals
-
-## Tools
-
+**Tools**
 - Git
 - GitHub
 - SQL
 - Linux CLI
+- Cisco
 - Fortinet
-- Cisco Networking
 
 ---
 
-# 📂 Featured Projects
+## 📂 Featured Projects
 
-## 🔐 Cybersecurity
+### 🔐 Cybersecurity
 
 - Security Incident Investigation
 - Enterprise Vulnerability Assessment
 - Bank Risk Register
 - PASTA Threat Model
 
-## 💻 Software Development
+### 💻 Software Development
 
-- MediBook Capstone Project
+- MediBook Capstone
 
 ---
 
-# 🌱 Currently Learning
+## 🌱 Currently Learning
 
 - AWS Cloud Practitioner
 - Windows Server
 - Active Directory
 - PowerShell
-- Advanced Networking
+- Linux Administration
 - Cloud Security
 
 ---
 
-# 📫 Connect With Me
+## 📫 Connect With Me
 
 - **LinkedIn:** www.linkedin.com/in/anthony-roberts-b78a1272
 - **GitHub:** github.com/AJRobertsIT
 
 ---
 
-> *"Continuous learning, practical experience, and professional growth."*
+> *"Continuous learning, practical experience, and a commitment to solving technical challenges."*
 
 Thank you for visiting my profile!
